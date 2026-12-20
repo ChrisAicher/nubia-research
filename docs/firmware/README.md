@@ -7,6 +7,7 @@ Independent, read-only investigation of the Nubia Z2571N running Android 16. Thi
 - [Overnight reboots and preloaded applications](reboot-and-preloads.md)
 
 - [Preload static review and debloating considerations](preload-static-review.md)
+- [Hotspot timeout and client disconnection](hotspot-timeout.md)
 
 ## Reproduction
 
